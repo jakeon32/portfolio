@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;600;700&family=Black+Han+Sans&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navigation -->
+    <nav id="mainNav">
+        <div class="logo">포트폴리오</div>
+        <ul class="nav-links">
+            <li><a href="#home">홈</a></li>
+            <li><a href="#work">작업물</a></li>
+            <li><a href="#about">소개</a></li>
+            <li><a href="#contact">연락</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                디지털 경험을<br>
+                <span class="gradient-text">디자인합니다</span>
+            </h1>
+            <p class="hero-subtitle">
+                창의성과 기능성을 결합하여 웹 디자인과 사용자 경험의 경계를 넓혀가는, 신중하게 제작된 프로젝트 컬렉션입니다.
+            </p>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">스크롤</span>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-section" id="work">
+        <div class="section-header">
+            <h2 class="section-title">선별된 작업물</h2>
+            <p class="section-description">
+                UI/UX 디자인, 웹 개발, 크리에이티브 디렉션을 아우르는 엄선된 프로젝트를 만나보세요.
+            </p>
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Portfolio Items -->
+            <article class="portfolio-item size-large fade-in parallax" data-id="1">
+                <div class="item-image">
+                    <img src="images/ui_dashboard_dark.png" alt="AI Dashboard Design">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">UI/UX 디자인</div>
+                        <h3 class="item-title">AI 기반 대시보드 리디자인</h3>
+                        <p class="item-description">데이터 시각화와 사용자 워크플로우 최적화에 중점을 둔 복잡한 분석 플랫폼의 전면 재설계</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.11</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-medium fade-in parallax" data-id="2">
+                <div class="item-image">
+                    <img src="images/ui_creative_abstract.png" alt="Interactive Portfolio">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">웹 개발</div>
+                        <h3 class="item-title">인터랙티브 포트폴리오</h3>
+                        <p class="item-description">스크롤 애니메이션과 3D 요소를 활용한 현대적인 포트폴리오</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.10</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-tall fade-in parallax" data-id="3">
+                <div class="item-image">
+                    <img src="images/ui_mobile_fitness.png" alt="Fitness App">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">모바일 앱</div>
+                        <h3 class="item-title">피트니스 트래킹 앱</h3>
+                        <p class="item-description">개인 건강 모니터링을 위한 iOS 및 Android 앱 디자인</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.09</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-wide fade-in parallax" data-id="4">
+                <div class="item-image">
+                    <img src="images/ui_creative_abstract.png" alt="Brand Identity Motion">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">모션 디자인</div>
+                        <h3 class="item-title">브랜드 아이덴티티 애니메이션</h3>
+                        <p class="item-description">테크 스타트업을 위한 동적 로고 애니메이션과 브랜드 가이드라인</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.08</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-tall fade-in parallax" data-id="5">
+                <div class="item-image">
+                    <img src="images/ui_fashion_ecommerce.png" alt="Fashion Retail App">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">이커머스</div>
+                        <h3 class="item-title">패션 리테일 플랫폼</h3>
+                        <p class="item-description">AR 체험 기능을 갖춘 엔드투엔드 쇼핑 경험</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.07</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-medium fade-in parallax" data-id="6">
+                <div class="item-image">
+                    <img src="images/ui_game_fantasy.png" alt="RPG Game UI">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">게임 UI</div>
+                        <h3 class="item-title">RPG 인터페이스 디자인</h3>
+                        <p class="item-description">커스텀 아이콘을 활용한 판타지 테마의 게임 인터페이스</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.06</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-small fade-in parallax" data-id="7">
+                <div class="item-image">
+                    <img src="images/ui_ai_tool.png" alt="AI Image Generator">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">AI 도구</div>
+                        <h3 class="item-title">AI 이미지 생성기</h3>
+                        <p class="item-description">실시간 프리뷰를 제공하는 AI 기반 크리에이티브 도구</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.05</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item size-wide fade-in parallax" data-id="8">
+                <div class="item-image">
+                    <img src="images/ui_dashboard_dark.png" alt="Financial Analytics">
+                </div>
+                <div class="item-content">
+                    <div>
+                        <div class="item-category">데이터 시각화</div>
+                        <h3 class="item-title">금융 애널리틱스</h3>
+                        <p class="item-description">시장 분석을 위한 인터랙티브 차트와 대시보드</p>
+                    </div>
+                    <div class="item-meta">
+                        <span class="item-date">2024.04</span>
+                        <div class="item-arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Detail View -->
+    <div class="detail-view" id="detailView">
+        <div class="close-btn" id="closeBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+        </div>
+        <div class="detail-content" id="detailContent">
+            <!-- Dynamic content -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">열정과 세심함으로 디자인되었습니다.</p>
+            <ul class="footer-links">
+                <li><a href="#">트위터</a></li>
+                <li><a href="#">인스타그램</a></li>
+                <li><a href="#">링크드인</a></li>
+                <li><a href="#">깃허브</a></li>
+            </ul>
+            <p class="footer-text" style="opacity: 0.5;">© 2024 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
